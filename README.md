@@ -408,7 +408,7 @@ Special thanks to the open-source community for maintaining these exceptional to
 
 # Author
 
-**SaviourVPN**
+**TheCyberSaviour**
 
 Secure • Reliable • Self-Hosted VPN Infrastructure
 
